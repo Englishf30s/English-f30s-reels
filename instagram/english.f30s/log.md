@@ -1,0 +1,9 @@
+# log.md · @english.f30s
+
+Journal des publications, lu par ig-audit et ig-plan. Une ligne par post, la plus récente en bas.
+Format : date | format | expression | lieu de la scène | accroche (première phrase) | lien
+
+2026-12-12 | reel+story | I'm broke | - | - | https://www.instagram.com/reel/Dg12m_ohr9e/
+2026-12-12 | reel+story | No way! | - | - | https://www.instagram.com/reel/Dg2dKxtOOZx/
+2026-12-12 | reel+story | I'm starving | - | - | https://www.instagram.com/reel/Dg2dXsAxAoP/
+2026-12-12 | reel+story | It's up to you | stand de snack, médina | صاحبي حاير، شنو ياكل؟ | https://www.instagram.com/reel/Dg3JPpghNK4/
