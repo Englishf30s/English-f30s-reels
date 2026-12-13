@@ -21,16 +21,20 @@ Compte Instagram Business, id 17841464257144477.
 - **Emoji en légende :** deux ou trois, comme ponctuation.
 - **Gros mots :** non.
 
-## Format fixe des reels (15 s, 9:16)
+## Format fixe des reels (15 s, 9:16), format QUIZ depuis le 13/12/2026
 
-0-3 s accroche en darija sans anglais · 3-7 s « بالنجليزية كتقول: <expression> » · 7-12 s le sens + « تبعني باش تتعلم تعبير جديد كل نهار! » · 12-15 s chute sans parole.
-Story « question » de 5,2 s qui ne révèle pas l'expression.
+Raison : audit du 13/12 sur 5 reels, 35 à 56 % de départs avant 3 s, 6 à 8 s regardées sur 15, 0 commentaire.
+0-3 s carte question à l'écran dès la 1re image + voix « كيفاش تقول «<sens>» بالنجليزية؟ جاوب فالكومونتير! »
+3-7 s « الجواب: <expression>! » · 7-12 s « يعني: <sens>. تبعني باش تتعلم تعبير جديد كل نهار! » · 12-15 s chute + « عرفتيها؟ كتبها فالكومونتير 👇 ».
+Un reel par jour, à 20 h 42. Story « question » de 5,2 s qui ne révèle pas l'expression.
+Premier commentaire épinglé : « شكون عرفها قبل الجواب؟ 🙋‍♂️ كتبها هنا 👇 ». Répondre aux commentaires dans la première heure.
 
-## Légende (Job A de ig-caption : la vidéo porte l'accroche)
+## Légende (Job A de ig-caption ; la réponse n'est pas dans les 125 premiers caractères)
 
 ```
-<expression> <emoji> = <sens en darija> <emoji>
-<question d'engagement en darija>
+كيفاش تقول «<sens>» بالنجليزية؟ 🤔 جاوب فالكومونتير قبل ما تشوف الجواب 👇
+
+✅ الجواب: <expression> = <sens>
 Follow @english.f30s باش تتعلم تعبير جديد كل نهار!
 #englishbdarija #تعلم_الانجليزية #darija #maroc #learnenglish
 ```
