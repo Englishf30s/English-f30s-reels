@@ -7,3 +7,4 @@ Format : date | format | expression | lieu de la scène | accroche (première ph
 2026-12-12 | reel+story | No way! | - | - | https://www.instagram.com/reel/Dg2dKxtOOZx/
 2026-12-12 | reel+story | I'm starving | - | - | https://www.instagram.com/reel/Dg2dXsAxAoP/
 2026-12-12 | reel+story | It's up to you | stand de snack, médina | صاحبي حاير، شنو ياكل؟ | https://www.instagram.com/reel/Dg3JPpghNK4/
+2026-12-13 | reel+story | I'm on my way | petit taxi dans les embouteillages + terrasse de café, Casablanca | صاحبك كيتسناك فالقهوة؟ | https://www.instagram.com/reel/Dg5AmZ7BWtK/
