@@ -40,6 +40,12 @@ Follow @english.f30s باش تتعلم تعبير جديد كل نهار!
 ```
 Une seule demande (commenter). Cinq hashtags maximum.
 
+## Style visuel à respecter (demande de l'utilisateur, 14/12/2026)
+
+Toujours le même style que depuis le début du compte : claymation (pâte à modeler), lieux marocains du quotidien, et les mêmes textes par-dessus (badge @english.f30s en haut, pilules, sous-titres bleu foncé en Noto Sans Arabic / Poppins, pilule orange « Follow @english.f30s »). Ne pas changer de style visuel, même en s'inspirant d'une vidéo d'un autre style.
+
+Format alternatif validé le 14/12 : « erreur courante » (deux personnages qui parlent à l'écran, l'erreur avec ❌, la correction avec ✅, puis une question au spectateur à écrire en commentaire), même style visuel.
+
 ## Limites
 
 - Aucun fait inventé, aucun chiffre d'abonnés ou de résultats inventé.
