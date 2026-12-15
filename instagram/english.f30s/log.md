@@ -11,3 +11,4 @@ Format : date | format | expression | lieu de la scène | accroche (première ph
 2026-12-13 | reel+story quiz | Take it easy | plage de Casablanca (parasol dans le vent) | كيفاش تقول «بشوية عليك» بالنجليزية؟ | https://www.instagram.com/reel/Dg5xOmpBwHf/ | voix Fish
 2026-12-14 | reel+story erreur courante | I have 20 years -> I'm 20 years old | banc sur la corniche de Casablanca au coucher du soleil (2 personnages, dialogue à l'écran) | شحال فعمرك؟ قولها بالنجليزية! | https://www.instagram.com/reel/Dg8HpODuyz6/
 2026-12-14 | reel+story quiz | Never mind | hanout de quartier (comptoir, bocal de bonbons) | كيفاش تقول «خليها، ماشي مشكل» بالنجليزية؟ | https://www.instagram.com/reel/Dg8WE76xJpx/ | voix Fish
+2026-12-15 | reel+story quiz | I'm done | cuisine de maison (montagne de vaisselle) | كيفاش تقول «صافي، ساليت» بالنجليزية؟ | https://www.instagram.com/reel/Dg-65VlvTzq/ | voix Fish
