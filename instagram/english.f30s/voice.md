@@ -66,3 +66,7 @@ Règles à appliquer : visages et action visibles dès la 1re image ; texte en h
 
 - **Mot-clé :** aucun pour l'instant.
 - **Lien :** aucun.
+
+## Voix validée le 19/12/2026 (ElevenLabs)
+
+Darija : voix « Achraf » (voice_id NVRXBDmA6I8ZAldiUWuB), modèle eleven_v3, balise [excited], texte en darija **sans signes de voyelles** (vocalisé, il sonne arabe classique et lourd), accéléré avec atempo 1.12. Anglais : « Faisal » (cnn6XzjxkNJjoOrZnQ2L). L'utilisateur veut une voix 100 % marocaine, rapide, jamais lente.
