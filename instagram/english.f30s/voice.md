@@ -46,6 +46,16 @@ Toujours le même style que depuis le début du compte : claymation (pâte à mo
 
 Format alternatif validé le 14/12 : « erreur courante » (deux personnages qui parlent à l'écran, l'erreur avec ❌, la correction avec ✅, puis une question au spectateur à écrire en commentaire), même style visuel.
 
+## Audit du 19/12/2026 (12 reels, 20 abonnés)
+
+- Portée : 700 à 1 100 personnes pour les reels du 12 et du 13/12, puis environ 115 pour chaque reel depuis le 14/12.
+- Lien clair avec les départs avant 3 s : moins de ~50 % → poussé ; 53 à 70 % → bloqué à ~115.
+- Cause probable : la grande carte question cachait le visage du personnage 4-5 s, et 2 s de silence (compte à rebours) au début.
+- Commentaires réels : 1 seul en 12 reels (« easy lad »), en dehors de notre premier commentaire.
+- Ce qui a le mieux marché : deux personnages qui interagissent, visages visibles dès la 1re image (It's up to you : 35 % de départs), et les situations de tous les jours (I'm starving : 14 enregistrements, 7 partages).
+
+Règles à appliquer : visages et action visibles dès la 1re image ; texte en haut compact, jamais sur les visages ; pas plus de 0,8 s de silence avant la réponse ; reel de 12 à 14 s ; commentaire en une lettre (quiz A / B) ; répondre à chaque commentaire.
+
 ## Limites
 
 - Aucun fait inventé, aucun chiffre d'abonnés ou de résultats inventé.
