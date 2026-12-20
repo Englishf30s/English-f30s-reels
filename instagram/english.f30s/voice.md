@@ -56,6 +56,13 @@ Format alternatif validé le 14/12 : « erreur courante » (deux personnages qui
 
 Règles à appliquer : visages et action visibles dès la 1re image ; texte en haut compact, jamais sur les visages ; pas plus de 0,8 s de silence avant la réponse ; reel de 12 à 14 s ; commentaire en une lettre (quiz A / B) ; répondre à chaque commentaire.
 
+## Voix et personnages (décision de l'utilisateur du 20/12/2026, tous les jours)
+
+Mêmes voix tous les jours que la vidéo du dimanche : ce sont les personnages qui parlent à l'écran, bouches synchronisées (voix générées par Canva, mode on-camera).
+- La mère (foulard bleu-vert, gilet crème, robe bleu-vert, lunettes rondes) parle seulement en darija ; voix : jeune femme d'environ 30 ans, chaleureuse, claire et lente.
+- La petite fille (7 ans, cheveux bouclés avec une barrette fleur jaune, caftan jaune brodé) parle seulement en anglais ; voix : enfant, vive, claire et lente.
+Plus de voix off, plus de Fish Audio, plus de garçon au sweat jaune.
+
 ## Limites
 
 - Aucun fait inventé, aucun chiffre d'abonnés ou de résultats inventé.
