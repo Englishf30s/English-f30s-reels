@@ -1,0 +1,45 @@
+# phrases_used.md · @english.f30s
+
+Toutes les phrases et expressions déjà publiées (reels quotidiens et vidéos longues du dimanche).
+Avant de choisir une phrase, vérifie qu'elle n'est pas ici, ni trop proche d'une phrase ici (même sens).
+Format : date | format | anglais | darija
+
+## Reels quotidiens (expressions)
+2026-12-12 | quotidien | I'm broke | راني مزلوط
+2026-12-12 | quotidien | No way! | ماشي معقول
+2026-12-12 | quotidien | I'm starving | ميت بالجوع
+2026-12-12 | quotidien | It's up to you | انت اللي تختار
+2026-12-13 | quotidien | I'm on my way | راني فالطريق
+2026-12-13 | quotidien | Take it easy | بشوية عليك
+2026-12-14 | quotidien | I'm 20 years old | عندي 20 عام
+2026-12-14 | quotidien | Never mind | خليها، ماشي مشكل
+2026-12-15 | quotidien | I'm done | صافي، ساليت
+2026-12-16 | quotidien | Hang out | تدوز الوقت مع صحابك
+2026-12-17 | quotidien | Break a leg | الله يوفقك فالعرض
+2026-12-18 | quotidien | Piece of cake | ساهلة بزاف
+2026-12-19 | quotidien | I'm freezing | ميت بالبرد
+2026-12-19 | quotidien | It's not a big deal | ماشي شي حاجة كبيرة
+
+## Vidéos longues du dimanche
+
+### 2026-12-20 · 20 جملة كتقولها الماما كل نهار
+2026-12-20 | dimanche | Where were you? | فين كنتي؟
+2026-12-20 | dimanche | Wash your hands | غسلي يديك
+2026-12-20 | dimanche | Dinner is ready! | الماكلة واجدة
+2026-12-20 | dimanche | Bring me some water | جيبي ليا الما
+2026-12-20 | dimanche | Wake up early! | نوضي بكري!
+2026-12-20 | dimanche | Get dressed | لبسي حوايجك
+2026-12-20 | dimanche | Where are the keys? | فين الساروت؟
+2026-12-20 | dimanche | We're leaving now | دابا نخرجو
+2026-12-20 | dimanche | What do you want to eat? | شنو بغيتي تاكلي؟
+2026-12-20 | dimanche | Drink your milk | شربي الحليب
+2026-12-20 | dimanche | Close the door | سدي الباب
+2026-12-20 | dimanche | Open the window | حلي الشرجم
+2026-12-20 | dimanche | Study hard | قري مزيان
+2026-12-20 | dimanche | Help me a little | عاوني شوية
+2026-12-20 | dimanche | Clean your room | جمعي بيتك
+2026-12-20 | dimanche | Listen to me | سمعي الكلام
+2026-12-20 | dimanche | Turn off the light | طفي الضو
+2026-12-20 | dimanche | Don't be afraid | ما تخافيش
+2026-12-20 | dimanche | I love you so much | كنبغيك بزاف
+2026-12-20 | dimanche | Good night | تصبحي على خير
