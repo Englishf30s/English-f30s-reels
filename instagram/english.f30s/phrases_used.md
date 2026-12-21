@@ -19,6 +19,7 @@ Format : date | format | anglais | darija
 2026-12-18 | quotidien | Piece of cake | ساهلة بزاف
 2026-12-19 | quotidien | I'm freezing | ميت بالبرد
 2026-12-19 | quotidien | It's not a big deal | ماشي شي حاجة كبيرة
+2026-12-21 | quotidien | I'm exhausted | عييت بزاف
 
 ## Vidéos longues du dimanche
 
