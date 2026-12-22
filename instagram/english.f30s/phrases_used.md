@@ -20,6 +20,7 @@ Format : date | format | anglais | darija
 2026-12-19 | quotidien | I'm freezing | ميت بالبرد
 2026-12-19 | quotidien | It's not a big deal | ماشي شي حاجة كبيرة
 2026-12-21 | quotidien | I'm exhausted | عييت بزاف
+2026-12-22 | quotidien | Same here | حتى أنا
 
 ## Vidéos longues du dimanche
 
