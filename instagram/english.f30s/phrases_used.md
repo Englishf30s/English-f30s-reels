@@ -22,6 +22,7 @@ Format : date | format | anglais | darija
 2026-12-21 | quotidien | I'm exhausted | عييت بزاف
 2026-12-22 | quotidien | Same here | حتى أنا
 2026-12-23 | quotidien | What's up? | شنو الأخبار
+2026-12-24 | quotidien | Long time no see | شحال هادي ما شفتك
 
 ## Vidéos longues du dimanche
 

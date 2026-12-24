@@ -21,3 +21,4 @@ Format : date | format | expression | lieu de la scène | accroche (première ph
 2026-12-21 | reel+story quiz A/B mère-fille | I'm exhausted | B | I'm tired too much (A) | parc de Casablanca, banc après le jeu | https://www.instagram.com/reel/DhOXmEmh4f8/ | voix Canva lip-sync
 2026-12-22 | reel+story quiz A/B mère-fille | Same here | A | Even me (B) | boulangerie de quartier (msemen, four) | https://www.instagram.com/reel/DhQ8i37B2Ov/ | voix Canva lip-sync
 2026-12-23 | reel+story quiz A/B mère-fille | What's up? | B | What's the news? (A) | patio de riad (fontaine en zellige, banc) | https://www.instagram.com/reel/DhTh3T0RH88/ | voix Canva lip-sync (la mère rit au lieu de dire « برافو! يعني: شنو الأخبار », phrase gardée en sous-titre)
+2026-12-24 | reel+story quiz A/B mère-fille | Long time no see | A | From long time (B) | quai de gare de train (retour de chez la grand-mère, valise jaune) | https://www.instagram.com/reel/DhWGSbkSD1n/ | voix Canva lip-sync
