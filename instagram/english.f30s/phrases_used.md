@@ -24,6 +24,7 @@ Format : date | format | anglais | darija
 2026-12-23 | quotidien | What's up? | شنو الأخبار
 2026-12-24 | quotidien | Long time no see | شحال هادي ما شفتك
 2026-12-25 | quotidien | Hurry up! | زرب شوية
+2026-12-26 | quotidien | I'm kidding | كنضحك معاك
 
 ## Vidéos longues du dimanche
 
