@@ -49,3 +49,25 @@ Format : date | format | anglais | darija
 2026-12-20 | dimanche | Don't be afraid | ما تخافيش
 2026-12-20 | dimanche | I love you so much | كنبغيك بزاف
 2026-12-20 | dimanche | Good night | تصبحي على خير
+
+### 2026-12-27 · 20 جملة فالسوق
+2026-12-27 | dimanche | Hold my hand | شدي يدي
+2026-12-27 | dimanche | Stay close to me | بقاي حدايا
+2026-12-27 | dimanche | Pick three apples | خودي تلت تفاحات
+2026-12-27 | dimanche | These oranges are sweet | هاد الليمون حلو
+2026-12-27 | dimanche | How much is this? | بشحال هادي؟
+2026-12-27 | dimanche | It's too expensive | غالية بزاف
+2026-12-27 | dimanche | Give me a kilo | عطيني كيلو
+2026-12-27 | dimanche | Choose the red tomatoes | ختاري الطوماطيش الحمرين
+2026-12-27 | dimanche | Smell the cumin | شمي الكمون
+2026-12-27 | dimanche | Don't touch anything | ما تقيسي والو
+2026-12-27 | dimanche | Say thank you | قولي شكرا
+2026-12-27 | dimanche | We need some mint | خصنا شوية نعناع
+2026-12-27 | dimanche | The fish is fresh | الحوت طري
+2026-12-27 | dimanche | Don't run! | ما تجريش!
+2026-12-27 | dimanche | Wait for me here | تسناي هنا
+2026-12-27 | dimanche | Count the money | حسبي الفلوس
+2026-12-27 | dimanche | Carry this bag | هزي هاد الميكا
+2026-12-27 | dimanche | It's heavy! | تقيلة!
+2026-12-27 | dimanche | Don't forget the bread | ما تنساي الخبز
+2026-12-27 | dimanche | You did great today | خدمتي مزيان اليوم
