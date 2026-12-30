@@ -27,6 +27,7 @@ Format : date | format | anglais | darija
 2026-12-26 | quotidien | I'm kidding | كنضحك معاك
 2026-12-28 | quotidien | It's on me | خليها عليا
 2026-12-29 | quotidien | I'm in | أنا داخل معاكم
+2026-12-30 | quotidien | Keep in touch | نبقاو على تواصل
 
 ## Vidéos longues du dimanche
 
