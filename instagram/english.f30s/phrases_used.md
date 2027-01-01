@@ -29,6 +29,7 @@ Format : date | format | anglais | darija
 2026-12-29 | quotidien | I'm in | أنا داخل معاكم
 2026-12-30 | quotidien | Keep in touch | نبقاو على تواصل
 2026-12-31 | quotidien | My bad | سمح ليا، غلطتي
+2027-01-01 | quotidien | Fair enough | عندك الحق، واخا
 
 ## Vidéos longues du dimanche
 
